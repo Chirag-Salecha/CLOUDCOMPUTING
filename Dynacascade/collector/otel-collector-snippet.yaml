@@ -1,0 +1,14 @@
+# MERGE into your existing Collector config. Do not replace the file.
+exporters:
+  otlphttp/dynacascade:
+    endpoint: http://host.docker.internal:4319
+    encoding: json
+    compression: none
+    tls:
+      insecure: true
+
+service:
+  pipelines:
+    traces:
+      # Keep your existing receivers, processors and exporters; append this exporter.
+      exporters: [otlphttp/dynacascade]
