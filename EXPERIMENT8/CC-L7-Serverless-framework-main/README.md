@@ -132,6 +132,4 @@ See [implementation status](docs/implementation-status.md) for the recorded chec
 - OpenFaaS gateway authentication is enabled (`basic_auth=true`).
 - The gateway is accessed locally through port-forwarding in this lab; do not expose it publicly without suitable security controls.
 
-## Repository
 
-`https://github.com/Sankalp2772/CC-L7-Serverless-framework`
